@@ -4,13 +4,7 @@ import streamlit as st
 import pandas as pd
 import io
 from PIL import Image
-from ml_model import (
-    data_preparation, 
-    feature_engineering_and_eda, 
-    modeling_and_evaluation, 
-    save_model, 
-    load_and_predict
-)
+from ml_model import  data_preparation, feature_engineering_and_eda, modeling_and_evaluation, save_model, load_and_predict
 import database
 
 # Configuración inicial de Streamlit
