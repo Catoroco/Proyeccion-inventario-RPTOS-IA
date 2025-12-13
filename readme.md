@@ -15,7 +15,7 @@
 
 **Requisitos**
 - **Python:**: 3.8+ recomendado.
-- **Paquetes sugeridos:**: `joblib`, `scikit-learn`, `pandas`, `numpy`. Si `app.py` expone una API web: `Flask` o `FastAPI` según corresponda.
+- **Paquetes principales:**: `streamlit`, `pandas`, `numpy`, `scikit-learn`, `prophet`, `joblib`, `matplotlib`, `pillow`.
 
 **Instalación (PowerShell, Windows)**
 - **Crear y activar entorno virtual:**
@@ -34,9 +34,7 @@ pip install -r requirements.txt
 - **Instalar dependencias mínimas manualmente:**
 
 ```powershell
-pip install joblib scikit-learn pandas numpy
-# Si la app sirve una API web:
-pip install flask
+pip install streamlit pandas numpy scikit-learn prophet joblib matplotlib pillow
 ```
 
 **Uso**
@@ -47,8 +45,7 @@ python app.py
 ```
 
 - **Descripción rápida del flujo:**
-	- `app.py` — arranca la aplicación / expone endpoints.
-	- Los scripts en `ml_model.py` y `database.py` contienen la lógica de inferencia y persistencia.
+  - `app.py` — arranca la aplicación Streamlit para la interfaz de usuario.
 	- Los archivos `.joblib` contienen modelos y transformadores serializados que `app.py` o `ml_model.py` cargan para realizar predicciones.
 
 **Notas sobre los modelos**

@@ -1,0 +1,8 @@
+streamlit
+pandas
+pillow
+numpy
+scikit-learn
+prophet
+joblib
+matplotlib
