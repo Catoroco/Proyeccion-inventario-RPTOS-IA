@@ -70,8 +70,4 @@ python app.py
 
 ---
 
-Si quieres, puedo:
-- Generar un `requirements.txt` con dependencias básicas.
-- Añadir ejemplos de llamadas a la API (si `app.py` expone endpoints).
-- Crear un pequeño `README` en inglés también.
 
